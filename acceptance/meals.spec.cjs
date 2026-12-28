@@ -177,6 +177,27 @@ test('a meal logged offline is saved when the connection is back', async ({ page
     await expect(mealTitle(page, 'Dinner at home')).toBeVisible();
 });
 
+test('changes to the same meal on two devices are both kept', async ({ page, storage, newDevice }) => {
+    await page.goto('/');
+    await logMeal(page, 'Lentil soup');
+    await expect.poll(() => savedMeals(storage, 'Lentil soup')).toHaveLength(1);
+    await editMeal(page, { 'Calories (kcal)': '300', 'Protein (g)': '10' });
+    await expect.poll(() => savedMeals(storage, 'Lentil soup')[0]?.text).toContain(`<${schema}calories> "300 calories"`);
+    await synced(page);
+    const other = await newDevice();
+    await other.goto('/');
+    await expect(other.getByText('300 kcal · 10g protein')).toBeVisible();
+    await synced(other);
+
+    storage.offline = true;
+    await editMeal(page, { 'Calories (kcal)': '320' });
+    await editMeal(other, { 'Protein (g)': '18' });
+    storage.offline = false;
+    await storage.notify();
+
+    for (const device of [page, other]) await expect(device.getByText('320 kcal · 18g protein')).toBeVisible();
+});
+
 // The app logs in twice when it starts, and shows "Storage could not be opened: Authentication already in progress".
 // It does the same with the real rs.js.
 test.fixme('opening the app again while connected shows no error', async ({ page, storage }) => {

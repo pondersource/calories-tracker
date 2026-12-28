@@ -127,7 +127,9 @@ function syncRemoteChanges(): void {
     const module = storage.api.adapter ?? storage.api;
     const sync = debounce(() => Cloud.syncIfOnline(), 1000);
 
-    module.onChange?.(({ origin }) => origin === 'remote' && sync());
+    // A conflict is a document that was changed in both places. The copy now has the version of the storage,
+    // and a sync merges it with the changes made here, which the app still has.
+    module.onChange?.(({ origin }) => ['remote', 'conflict'].includes(origin) && sync());
 }
 
 /**
