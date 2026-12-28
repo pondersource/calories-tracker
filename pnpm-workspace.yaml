@@ -3,3 +3,5 @@ onlyBuiltDependencies:
 
 patchedDependencies:
     reka-ui: patches/reka-ui.patch
+    soukai-solid@0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0: patches/soukai-solid@0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0.patch
+    soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500: patches/soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500.patch

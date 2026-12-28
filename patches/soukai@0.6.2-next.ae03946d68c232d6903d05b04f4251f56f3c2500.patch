@@ -1,0 +1,27 @@
+diff --git a/dist/soukai.js b/dist/soukai.js
+index dba395158c1a652039ec0c40a6b68f5eb0d91a28..cce0c79fc11300a1ccd73f7ec4878569170b73d4 100644
+--- a/dist/soukai.js
++++ b/dist/soukai.js
+@@ -1551,7 +1551,7 @@ const rt = /* @__PURE__ */ new WeakSet(), v = /* @__PURE__ */ new WeakMap(), u =
+       for (const e of Object.values(this._relations)) {
+         if (!e.enabled || e.deleteStrategy !== "cascade")
+           continue;
+-        (await e.getModels()).forEach((s) => s.populateCascadeModels(t));
++        await Promise.all((await e.getModels()).map((s) => s.populateCascadeModels(t)));
+       }
+     }
+   }
+diff --git a/src/models/Model.ts b/src/models/Model.ts
+index 61fa1021949320aa4d4aa54bd24e78007da44640..0ce448ce683109d7b950ec14eeb74ab4414f0dcf 100644
+--- a/src/models/Model.ts
++++ b/src/models/Model.ts
+@@ -1480,7 +1480,8 @@ export class Model {
+ 
+             const relationModels = await relation.getModels();
+ 
+-            relationModels.forEach((model) => model.populateCascadeModels(cascadeModels));
++            // Without waiting, models related to related models are not always deleted.
++            await Promise.all(relationModels.map((model) => model.populateCascadeModels(cascadeModels)));
+         }
+     }
+ 
