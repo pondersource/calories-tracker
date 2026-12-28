@@ -1,0 +1,35 @@
+diff --git a/dist/soukai-solid.js b/dist/soukai-solid.js
+index c6c0966d7e669615f7d7361dc868fd4c0ef0d034..438f7bb424cca3e59da92e3559b901302705271e 100644
+--- a/dist/soukai-solid.js
++++ b/dist/soukai-solid.js
+@@ -1053,6 +1053,7 @@ class fe extends Ne {
+     super(t, e);
+   }
+   setForeignAttributes() {
++    S(this.parent);
+   }
+   clearForeignAttributes() {
+   }
+diff --git a/src/models/relations/DocumentContainsManyRelation.ts b/src/models/relations/DocumentContainsManyRelation.ts
+index c3cff8d303dd767fca05d25782ad5b3139e690ed..7f1938a993f21b5c7ef0c57d673374ba07470d58 100644
+--- a/src/models/relations/DocumentContainsManyRelation.ts
++++ b/src/models/relations/DocumentContainsManyRelation.ts
+@@ -2,6 +2,7 @@ import { arrayFilter, tap } from '@noeldemartin/utils';
+ import { MultiModelRelation } from 'soukai';
+ import type { Attributes, EngineDocument } from 'soukai';
+ 
++import { bustWeakMemoModelCache } from 'soukai-solid/models/utils';
+ import RDFDocument from 'soukai-solid/solid/RDFDocument';
+ import type { SolidModel } from 'soukai-solid/models/SolidModel';
+ import type { SolidModelConstructor } from 'soukai-solid/models/inference';
+@@ -22,7 +23,9 @@ export default class DocumentContainsManyRelation<
+     }
+ 
+     public setForeignAttributes(): void {
+-        // nothing to do here, these models don't have any attributes pointing to each other.
++        // These models don't have any attributes pointing to each other, but
++        // without this a second model attached after saving is never saved.
++        bustWeakMemoModelCache(this.parent);
+     }
+ 
+     public clearForeignAttributes(): void {

@@ -1,4 +1,4 @@
-import { podUrl, webId } from '@aerogel/cypress';
+import { podUrl } from '@aerogel/cypress';
 import { stringToSlug, uuid } from '@noeldemartin/utils';
 
 describe('App', () => {
@@ -11,7 +11,7 @@ describe('App', () => {
 
     it('Logs in without recipes', () => {
         // Act
-        cy.ariaInput('Login url').type(`${webId()}{enter}`);
+        connectSolid();
         cy.solidLogin();
 
         // Assert
@@ -201,6 +201,12 @@ describe('App', () => {
 
         cy.press('History');
         cy.get('.month-picker button').click();
+
+        // The picker opens in the current year.
+        for (let year = new Date().getFullYear(); year > 2025; year--) {
+            cy.get('.month-picker button').eq(1).click();
+        }
+
         cy.press('Jan');
 
         // Assert
@@ -439,6 +445,18 @@ describe('App', () => {
 
 });
 
+function connectSolid() {
+    // The widget finds the Pod through the profile.
+    cy.solidUpdateDocument(
+        '/profile/card',
+        `INSERT DATA { <#me> <http://www.w3.org/ns/pim/space#storage> <${podUrl('/')}> . }`,
+    );
+    cy.press('Connect storage');
+    cy.get('.rs-choose-solid').scrollIntoView().click();
+    cy.get('[name="rs-provider-address"]').type(new URL(podUrl()).origin);
+    cy.get('.rs-solid-connect').click();
+}
+
 function setupAccount(options: { ingredients?: string[] } = {}) {
     cy.solidCreateDocument('/cookbook/ramen', 'turtle/ramen.ttl');
     cy.solidCreateDocument('/settings/privateTypeIndex', '<> a <http://www.w3.org/ns/solid/terms#TypeIndex> .');
@@ -458,9 +476,10 @@ function setupAccount(options: { ingredients?: string[] } = {}) {
         });
     }
 
-    cy.ariaInput('Login url').type(`${webId()}{enter}`);
-
+    // Before the browser leaves the app for the login page.
     setupNutritionixFixtures();
+
+    connectSolid();
 }
 
 function setupNutritionixFixtures() {

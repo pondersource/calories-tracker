@@ -49,6 +49,10 @@ export interface NutritionixIngredient {
 export class NutritionixService extends Service {
 
     public async getNutrition(ingredient: string): Promise<NutritionixIngredient | undefined> {
+        if (!this.appId || !this.appKey) {
+            return;
+        }
+
         try {
             const foodInGrams = await this.findIngredient(`100g ${ingredient}`);
             const foodInMilliliters = await this.findIngredient(`100ml ${ingredient}`);

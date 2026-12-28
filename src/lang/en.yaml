@@ -169,5 +169,17 @@ ui:
     save: Save
     cancel: Cancel
 
+user:
+    logIn: Connect storage
+
+solid:
+    logoutConfirmMessage: Logging out will remove all the data from this device, but you'll still have it in your storage.
+    logoutConfirmMessageWithLocalChanges: There are some changes that haven't been synchronized and will be lost, but the rest of the data will remain in your storage.
+    disconnectConfirmMessage: You'll need to connect your storage again to synchronize your data.
+
+cloud:
+    info:
+        disconnected: You are disconnected from your storage, all the changes you make will remain in your device.
+
 errors:
     required: This is required

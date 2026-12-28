@@ -8,6 +8,12 @@ patchedDependencies:
   reka-ui:
     hash: 43dddf73473dfab67f28a53f37c37aa5635b28c81fa4e63752143715f78c8a3f
     path: patches/reka-ui.patch
+  soukai-solid@0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0:
+    hash: 4109651d5f29bf4867da2d0d71c3de6866b234b262ffe444dcaf1cda1274e76d
+    path: patches/soukai-solid@0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0.patch
+  soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500:
+    hash: fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993
+    path: patches/soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500.patch
 
 importers:
 
@@ -21,16 +27,16 @@ importers:
         version: 0.1.1-next.83b702b110078faef3926d147f4746121b64a2d5(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))
       '@aerogel/plugin-local-first':
         specifier: next
-        version: 0.1.1-next.94615c8c1d3ad8345df40e3a5f940a857c927a76(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(@aerogel/plugin-solid@0.1.1-next.b342b522bd4e8a154c68962bb545cd8ae66010c3(7ed51621974db9bb54a69f9791f21b9c))(@aerogel/plugin-soukai@0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500))(soukai-solid@0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)(web-streams-polyfill@3.3.3))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)(web-streams-polyfill@3.3.3)
+        version: 0.1.1-next.94615c8c1d3ad8345df40e3a5f940a857c927a76(7b27f540b46aad389aa0f5eecfd1ec9a)
       '@aerogel/plugin-routing':
         specifier: next
-        version: 0.1.1-next.7fce7b4ce55cfb9c329a7746f571015aedc8e3bd(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(@aerogel/plugin-soukai@0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500))(@aerogel/vite@0.1.1-next.0ee2b773e929459121340004079fb8080bafc292(@babel/parser@7.28.5)(vite@6.3.1(@types/node@20.17.30)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.44.1)(yaml@2.8.1))(vue@3.5.22(typescript@5.8.3))(workbox-build@7.3.0)(workbox-window@7.3.0))(vue-router@4.5.0(vue@3.5.22(typescript@5.8.3)))
+        version: 0.1.1-next.7fce7b4ce55cfb9c329a7746f571015aedc8e3bd(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(@aerogel/plugin-soukai@0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993)))(@aerogel/vite@0.1.1-next.0ee2b773e929459121340004079fb8080bafc292(@babel/parser@7.28.5)(vite@6.3.1(@types/node@20.17.30)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.44.1)(yaml@2.8.1))(vue@3.5.22(typescript@5.8.3))(workbox-build@7.3.0)(workbox-window@7.3.0))(vue-router@4.5.0(vue@3.5.22(typescript@5.8.3)))
       '@aerogel/plugin-solid':
         specifier: next
-        version: 0.1.1-next.b342b522bd4e8a154c68962bb545cd8ae66010c3(7ed51621974db9bb54a69f9791f21b9c)
+        version: 0.1.1-next.b342b522bd4e8a154c68962bb545cd8ae66010c3(828b3cb56ff66571b4c547fed4d70133)
       '@aerogel/plugin-soukai':
         specifier: next
-        version: 0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)
+        version: 0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993))
       '@intlify/unplugin-vue-i18n':
         specifier: 6.0.5
         version: 6.0.5(@vue/compiler-dom@3.5.24)(eslint@8.57.1)(rollup@2.79.2)(typescript@5.8.3)(vue-i18n@11.1.3(vue@3.5.22(typescript@5.8.3)))(vue@3.5.22(typescript@5.8.3))
@@ -48,10 +54,10 @@ importers:
         version: 4.0.0-beta.0
       soukai:
         specifier: next
-        version: 0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500
+        version: 0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993)
       soukai-solid:
         specifier: next
-        version: 0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)(web-streams-polyfill@3.3.3)
+        version: 0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0(patch_hash=4109651d5f29bf4867da2d0d71c3de6866b234b262ffe444dcaf1cda1274e76d)(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993))(web-streams-polyfill@3.3.3)
       tailwindcss:
         specifier: 4.1.4
         version: 4.1.4
@@ -6589,47 +6595,47 @@ snapshots:
       '@aerogel/core': 0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3))
       '@noeldemartin/utils': 0.7.1-next.5f7bc66cad4aaa2dce4a2314e99d562ff3ab993b
 
-  ? '@aerogel/plugin-local-first@0.1.1-next.94615c8c1d3ad8345df40e3a5f940a857c927a76(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(@aerogel/plugin-solid@0.1.1-next.b342b522bd4e8a154c68962bb545cd8ae66010c3(7ed51621974db9bb54a69f9791f21b9c))(@aerogel/plugin-soukai@0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500))(soukai-solid@0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)(web-streams-polyfill@3.3.3))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)(web-streams-polyfill@3.3.3)'
-  : dependencies:
+  '@aerogel/plugin-local-first@0.1.1-next.94615c8c1d3ad8345df40e3a5f940a857c927a76(7b27f540b46aad389aa0f5eecfd1ec9a)':
+    dependencies:
       '@aerogel/core': 0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3))
-      '@aerogel/plugin-solid': 0.1.1-next.b342b522bd4e8a154c68962bb545cd8ae66010c3(7ed51621974db9bb54a69f9791f21b9c)
-      '@aerogel/plugin-soukai': 0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)
+      '@aerogel/plugin-solid': 0.1.1-next.b342b522bd4e8a154c68962bb545cd8ae66010c3(828b3cb56ff66571b4c547fed4d70133)
+      '@aerogel/plugin-soukai': 0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993))
       '@noeldemartin/solid-utils': 0.6.1(web-streams-polyfill@3.3.3)
       '@noeldemartin/utils': 0.7.1-next.5f7bc66cad4aaa2dce4a2314e99d562ff3ab993b
       idb: 8.0.3
-      soukai: 0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500
-      soukai-solid: 0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)(web-streams-polyfill@3.3.3)
+      soukai: 0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993)
+      soukai-solid: 0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0(patch_hash=4109651d5f29bf4867da2d0d71c3de6866b234b262ffe444dcaf1cda1274e76d)(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993))(web-streams-polyfill@3.3.3)
     transitivePeerDependencies:
       - web-streams-polyfill
 
-  '@aerogel/plugin-routing@0.1.1-next.7fce7b4ce55cfb9c329a7746f571015aedc8e3bd(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(@aerogel/plugin-soukai@0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500))(@aerogel/vite@0.1.1-next.0ee2b773e929459121340004079fb8080bafc292(@babel/parser@7.28.5)(vite@6.3.1(@types/node@20.17.30)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.44.1)(yaml@2.8.1))(vue@3.5.22(typescript@5.8.3))(workbox-build@7.3.0)(workbox-window@7.3.0))(vue-router@4.5.0(vue@3.5.22(typescript@5.8.3)))':
-    dependencies:
+  ? '@aerogel/plugin-routing@0.1.1-next.7fce7b4ce55cfb9c329a7746f571015aedc8e3bd(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(@aerogel/plugin-soukai@0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993)))(@aerogel/vite@0.1.1-next.0ee2b773e929459121340004079fb8080bafc292(@babel/parser@7.28.5)(vite@6.3.1(@types/node@20.17.30)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.44.1)(yaml@2.8.1))(vue@3.5.22(typescript@5.8.3))(workbox-build@7.3.0)(workbox-window@7.3.0))(vue-router@4.5.0(vue@3.5.22(typescript@5.8.3)))'
+  : dependencies:
       '@aerogel/core': 0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3))
-      '@aerogel/plugin-soukai': 0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)
+      '@aerogel/plugin-soukai': 0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993))
       '@aerogel/vite': 0.1.1-next.0ee2b773e929459121340004079fb8080bafc292(@babel/parser@7.28.5)(vite@6.3.1(@types/node@20.17.30)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.44.1)(yaml@2.8.1))(vue@3.5.22(typescript@5.8.3))(workbox-build@7.3.0)(workbox-window@7.3.0)
       '@noeldemartin/utils': 0.7.1-next.5f7bc66cad4aaa2dce4a2314e99d562ff3ab993b
       vue-router: 4.5.0(vue@3.5.22(typescript@5.8.3))
 
-  '@aerogel/plugin-solid@0.1.1-next.b342b522bd4e8a154c68962bb545cd8ae66010c3(7ed51621974db9bb54a69f9791f21b9c)':
+  '@aerogel/plugin-solid@0.1.1-next.b342b522bd4e8a154c68962bb545cd8ae66010c3(828b3cb56ff66571b4c547fed4d70133)':
     dependencies:
       '@aerogel/core': 0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3))
-      '@aerogel/plugin-soukai': 0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)
+      '@aerogel/plugin-soukai': 0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993))
       '@aerogel/vite': 0.1.1-next.0ee2b773e929459121340004079fb8080bafc292(@babel/parser@7.28.5)(vite@6.3.1(@types/node@20.17.30)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.44.1)(yaml@2.8.1))(vue@3.5.22(typescript@5.8.3))(workbox-build@7.3.0)(workbox-window@7.3.0)
       '@inrupt/solid-client-authn-browser': 2.5.0
       '@noeldemartin/solid-utils': 0.6.1(web-streams-polyfill@3.3.3)
       '@noeldemartin/utils': 0.7.1-next.5f7bc66cad4aaa2dce4a2314e99d562ff3ab993b
       solid-auth-client: 2.4.1(encoding@0.1.13)
-      soukai: 0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500
-      soukai-solid: 0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)(web-streams-polyfill@3.3.3)
+      soukai: 0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993)
+      soukai-solid: 0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0(patch_hash=4109651d5f29bf4867da2d0d71c3de6866b234b262ffe444dcaf1cda1274e76d)(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993))(web-streams-polyfill@3.3.3)
     transitivePeerDependencies:
       - encoding
       - web-streams-polyfill
 
-  '@aerogel/plugin-soukai@0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)':
+  '@aerogel/plugin-soukai@0.1.1-next.9089cf50b6e252df5d7c6f134d3d287dae86fc73(@aerogel/core@0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3)))(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993))':
     dependencies:
       '@aerogel/core': 0.1.1-next.99b3fb08de2a9c2e13062ba0459f432627992d23(@tailwindcss/forms@0.5.10(tailwindcss@4.1.4))(@tailwindcss/typography@0.5.16(tailwindcss@4.1.4))(tailwindcss@4.1.4)(typescript@5.8.3)(vue@3.5.22(typescript@5.8.3))
       '@noeldemartin/utils': 0.7.1-next.5f7bc66cad4aaa2dce4a2314e99d562ff3ab993b
-      soukai: 0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500
+      soukai: 0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993)
 
   '@aerogel/vite@0.1.1-next.0ee2b773e929459121340004079fb8080bafc292(@babel/parser@7.28.5)(vite@6.3.1(@types/node@20.17.30)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.44.1)(yaml@2.8.1))(vue@3.5.22(typescript@5.8.3))(workbox-build@7.3.0)(workbox-window@7.3.0)':
     dependencies:
@@ -14344,12 +14350,12 @@ snapshots:
     transitivePeerDependencies:
       - web-streams-polyfill
 
-  soukai-solid@0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500)(web-streams-polyfill@3.3.3):
+  soukai-solid@0.6.2-next.c1689308eee230a59a06920e13146b95a6ccabc0(patch_hash=4109651d5f29bf4867da2d0d71c3de6866b234b262ffe444dcaf1cda1274e76d)(soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993))(web-streams-polyfill@3.3.3):
     dependencies:
       '@noeldemartin/solid-utils': 0.6.1(web-streams-polyfill@3.3.3)
       '@noeldemartin/utils': 0.7.2
       '@rdfjs/types': 2.0.1
-      soukai: 0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500
+      soukai: 0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993)
     transitivePeerDependencies:
       - web-streams-polyfill
 
@@ -14358,7 +14364,7 @@ snapshots:
       '@noeldemartin/utils': 0.7.2
       idb: 8.0.3
 
-  soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500:
+  soukai@0.6.2-next.ae03946d68c232d6903d05b04f4251f56f3c2500(patch_hash=fb29c5d6e343c4ac94d7595f0f317377d47b0ce40519bcea5dc8cd08bd368993):
     dependencies:
       '@noeldemartin/utils': 0.7.2
       idb: 8.0.3

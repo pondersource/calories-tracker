@@ -3,10 +3,21 @@
 @import '@aerogel/plugin-local-first';
 @import '@aerogel/plugin-routing';
 
+/* Below the modals and above the navigation of small screens. The app leaves room for it in App.vue. */
+#storage-widget {
+    z-index: 40 !important;
+}
+
+#app:has(footer nav) ~ #storage-widget {
+    bottom: var(--spacing-mobile-footer-height) !important;
+    left: 0 !important;
+}
+
 @theme {
     --font-shantell-sans: 'Shantell Sans', sans-serif;
 
     --spacing-mobile-footer-height: theme('spacing.20');
+    --spacing-storage-widget-height: theme('spacing.20');
 
     --color-primary-50: #effaf3;
     --color-primary-100: #d8f3e0;
