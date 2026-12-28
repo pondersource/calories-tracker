@@ -55,4 +55,9 @@ you lint, because the build generates the types of the components.
 - `pnpm build`
 - `pnpm lint`
 - `pnpm test`
-- `pnpm cy:test` for the browser tests
+- `pnpm cy:test` for the browser tests on a Solid Pod
+- `npm --prefix acceptance test` for the browser tests on other storages, after
+  `pnpm build`, `npm ci --prefix acceptance` and
+  `npx --prefix acceptance playwright install chromium`. Most of them replace
+  rs.js with [acceptance/rs-stub](acceptance/rs-stub/README.md);
+  `remotestorage.spec.cjs` uses the real one with a local storage server
