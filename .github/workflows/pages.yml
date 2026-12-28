@@ -45,6 +45,11 @@ jobs:
           path: atomic-sdk-source
           persist-credentials: false
 
+      # The app's own Node.js version is too old for Atomic's pnpm.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
       - uses: pnpm/action-setup@v4
         with:
           package_json_file: atomic-sdk-source/browser/package.json
