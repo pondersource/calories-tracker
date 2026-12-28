@@ -470,9 +470,10 @@ function setupAccount(options: { ingredients?: string[] } = {}) {
         });
     }
 
-    connectSolid();
-
+    // Before the browser leaves the app for the login page.
     setupNutritionixFixtures();
+
+    connectSolid();
 }
 
 function setupNutritionixFixtures() {
