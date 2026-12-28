@@ -14,7 +14,7 @@ export default defineConfig({
         Aerogel({
             name: 'Calories Tracker',
             description: 'Watch your calories!',
-            baseUrl: 'https://calories.noeldemartin.com',
+            baseUrl: 'https://calories-tracker.pondersource.com',
             themeColor: '#fff',
             icons: [
                 {

@@ -5,11 +5,13 @@
             {{ $t('app.title') }}
         </h1>
         <Markdown class="mt-4 text-center" lang-key="home.welcome" />
-        <SolidLogin class="mt-2" />
+        <Button class="mt-2" @click="openStorage()">
+            {{ $t('user.logIn') }}
+        </Button>
         <span class="mt-2 text-center text-sm text-gray-500">
             {{ $t('home.orGetStarted') }}
         </span>
-        <Button class="mt-2" @click="$ui.modal(CreateMealModal)">
+        <Button class="mt-2" variant="secondary" @click="$ui.modal(CreateMealModal)">
             {{ $t('logs.add') }}
         </Button>
     </Page>
@@ -17,4 +19,5 @@
 
 <script setup lang="ts">
 import CreateMealModal from '@/components/meals/CreateMealModal.vue';
+import { openStorage } from '@/storage';
 </script>

@@ -8,7 +8,7 @@
         <div v-else :ref="(el) => (appHeader = el)" />
         <div class="grow" />
         <ErrorLogs />
-        <Account />
+        <StorageAccount />
     </header>
 </template>
 
