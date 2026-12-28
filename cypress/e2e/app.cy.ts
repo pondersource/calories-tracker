@@ -201,6 +201,12 @@ describe('App', () => {
 
         cy.press('History');
         cy.get('.month-picker button').click();
+
+        // The picker opens in the current year.
+        for (let year = new Date().getFullYear(); year > 2025; year--) {
+            cy.get('.month-picker button').eq(1).click();
+        }
+
         cy.press('Jan');
 
         // Assert
