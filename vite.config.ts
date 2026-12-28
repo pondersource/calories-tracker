@@ -66,6 +66,8 @@ export default defineConfig({
     },
     test: {
         clearMocks: true,
+        // The browser tests in acceptance/ run in Playwright.
+        dir: 'src',
         setupFiles: ['./src/testing/setup.ts'],
     },
 });
